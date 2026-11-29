@@ -37,7 +37,7 @@ hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:23443?sni=ge1.the-tech.studio&al
 hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.40.108:23443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый⚡️| 14
 hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:23443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇨🇦 Быстрый⚡️| 15
 hysteria2://v091qdINXDGSRwqBl9LqXg@188.120.226.125:21443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇪🇺 Быстрый⚡️| 16
-hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:21443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇪🇺 Быстрый⚡️| 
+hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:21443?sni=ge1.the-tech.studio&alpn=h3&insecure=0#🇪🇺 Быстрый⚡️| 17
 
 
 
