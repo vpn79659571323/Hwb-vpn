@@ -20,6 +20,23 @@ happ://routing/add/eyJibG9ja2lwIjpbXSwiYmxvY2tzaXRlcyI6W10sImRpcmVjdGlwIjpbIjEwL
 #color-profile: eyJiYWNrZ3JvdW5kR3JhZGllbnRSb3RhdGlvbkFuZ2xlIjozNy4xLCJzZXJ2ZXJSb3dCYWNrZ3JvdW5kQ29sb3IiOiIjMEQxRDMwRkYiLCJzdWJzSGVhZGVyQ29sb3IiOiIjMDA0RjdGRkYiLCJwcm9maWxlV2ViUGFnZUljb25Db2xvciI6IiNGRUZGRUZGRiIsInNlbGVjdGVkU2VydmVyUm93Q29sb3IiOiIjMDA0RjdGQjUiLCJkaXNjbG9zdXJlU3ViSGVhZGVyVGV4dENvbG9yIjoiI0ZGRkZGRkZGIiwiYnV0dG9uVGV4dENvbG9yIjoiIzAwQzg1M0ZGIiwiYnV0dG9uVGltZXJDb2xvciI6IiMwMEM4NTNGRiIsInN1YnNjcmlwdGlvbkluZm9CYWNrZ3JvdW5kQ29sb3IiOiIjMDA0RjdGRkYiLCJiYWNrZ3JvdW5kQ29sb3JzIjpbIiMwQzE4MzBGRiIsIiMxQzI4NDBGRiIsIiMyQzM4NTBGRiJdLCJkaXNjbG9zdXJlSGVhZGVyVGV4dENvbG9yIjoiI0ZGRkZGRkZGIiwiYmFja2dyb3VuZEdyYWRpZW50Q29sb3JJbnRlbnNpdHkiOjEsImFkZGl0aW9uYWxPcHRpb25zQnV0dG9uQ29sb3IiOiIjRkVGRkVGRkYiLCJidXR0b25JbWFnZVR5cGUiOiJkYXJrIiwic2VydmVyUm93U3ViVGl0bGVUZXh0Q29sb3IiOiIjRkVGRkVGRkYiLCJzdXBwb3J0SWNvbkNvbG9yIjoiI0ZGRkZGRkZGIiwidG9wQmFyQnV0dG9uc0NvbG9yIjoiI0ZGRkZGRkZGIiwic3Vic2NyaXB0aW9uVHJhZmZpY0JhY2tncm91bmRDb2xvciI6IiMwMDNFQkVGRiIsInN1YkhlYWRlckJ1dHRvbkNvbG9yIjoiI0ZGRkZGRkZGIiwiYnV0dG9uQ29sb3IiOiIjMUUxRTFFRkYiLCJwb3dlckljb25Db2xvciI6IiNGRUZGRUZGRiIsInN1YnNjcmlwdGlvbkluZm9UZXh0Q29sb3IiOiIjRkVGRkVGRkYiLCJzZXJ2ZXJSb3dUaXRsZVRleHRDb2xvciI6IiNGRUZGRUZGRiIsImJhY2tncm91bmRJbWFnZVR5cGUiOiJzeXN0ZW0iLCJlbGlwc2VDb2xvcnMiOlsiIzAwNDdFOEZGIiwiIzAwM0JCRUZGIiwiRkVGRkVGRkZGIiwiaW1hZ2U6OiJdLCJzZXJ2ZXJSb3dDaGV2cm9uQ29sb3IiOiIjRkVGRkVGRkYifQ==
 
 
+hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:8443?security=tls&fm=%7B%7D&sni=se1.the-tech.studio#🇩🇪 Основные 1
+hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:8443?security=tls&fm=%7B%7D&sni=se1.the-tech.studio#🇩🇪 Основные 2
+hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:8443?security=tls&fm=%7B%7D&sni=se1.the-tech.studio#🇩🇪 Основные 3
+hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:8443?security=tls&fm=%7B%7D&sni=se1.the-tech.studio#🇩🇪 Основные 4
+hysteria2://v091qdINXDGSRwqBl9LqXg@170.168.16.243:8443?security=tls&fm=%7B%7D&sni=se1.the-tech.studio#🇩🇪 Основные 5
+hysteria2://v091qdINXDGSRwqBl9LqXg@77.232.38.54:8443?security=tls&fm=%7B%7D&sni=se1.the-tech.studio#🇩🇪 Основные 6
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:46107?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=529f6d94d0fe7918#🇲🇽 Мексика
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:17443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=529f6d94d0fe7918#🇳🇱 Нидерланды
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@170.168.16.243:46102?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=529f6d94d0fe7918#🇵🇭 Филиппины
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:33443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=tr1.the-tech.studio&sid=529f6d94d0fe7918#🇱🇹 Литва
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:35443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=us1.the-tech.studio&sid=529f6d94d0fe7918#🇱🇻 Латвия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:31443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=fi1.the-tech.studio&sid=529f6d94d0fe7918#🇷🇺 Россия
+vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:32443?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=se1.the-tech.studio&sid=529f6d94d0fe7918#🇦🇷 Аргентина
+
+
+
+
 
 vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@188.120.226.125:46107?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=cb5cf18580eb9de6#🇵🇹 Португалия
 vless://4bf5d5fa-3f00-45d8-bc0c-21a8c2d5c085@77.232.38.54:46107?security=reality&encryption=none&pbk=wbW1CtZ1POZCFEi8nxjV2U75UcA2t10-sYwnp35NC2g&headerType=none&fp=firefox&type=tcp&sni=netherlands.the-tech.studio&sid=cb5cf18580eb9de6#🇳🇱 Нидерланды
