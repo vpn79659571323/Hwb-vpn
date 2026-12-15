@@ -41,7 +41,17 @@ vless://3b02a397-7078-4e8f-acf4-55bf5faa1a80@144.225.147.6:443?type=grpc&securit
 
 
 
-
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@de01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=testkknegr.online#🇵🇱 Польша
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@nl01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-e68732.testkknegr.online#🇫🇷 Франция
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@gb01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-gb2-223233.testkknegr.online#🇫🇮 Финляндия
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@pl01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-pl2-18861.testkknegr.online#🇳🇱 Нидерланды
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@se01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-4bcec0.testkknegr.online#🇺🇸 США
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@ch01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-ch2-7114.testkknegr.online#🇩🇪 Германия
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@ee01.kknetpan.pro:443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-ee2-13229.testkknegr.online#🇬🇧 Великобритания
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@fi01.kknetpan.pro:443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-1f4847.testkknegr.online#🇸🇪 Швеция
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@by01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-by-155.testkknegr.online#🇫🇷 Франция
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@bg01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-bg-11.testkknegr.online#🇫🇮 Финляндия
+vless://f436226e-7900-48f2-9ecf-7b8ffa4c26e7@tr01.kknetpan.pro:8443?mode=gun&security=tls&alpn=h2&encryption=none&fp=chrome&type=grpc&serviceName=vlgrpc&sni=kk-tr-74.testkknegr.online#🇩🇪 Германия
 
 
 
